@@ -110,10 +110,7 @@ An end-to-end ELT pipeline designed to process retail transaction data and prepa
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-singhal-88915a256)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=singhalkartik158@gmail.com)
-
-📧 **Email:** singhalkartik158@gmail.com
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-singhal-88915a256)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=singhalkartik158@gmail.com)---
 
 **Open to full-time opportunities and internships in Data Analytics, Business Analytics and Business Intelligence across Delhi, Noida, Gurugram and remote locations.**
