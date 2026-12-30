@@ -1,37 +1,120 @@
-# Hi, I'm Kartik 👋
+# Hi, I'm Kartik Singhal 👋
 
-Final-year MCA student (USICT, GGSIPU Delhi) turning data into decisions. I'm hunting for **Data Analyst / Business Analyst / BI Analyst** roles across Delhi NCR, and building projects to prove I can do the job, not just talk about it.
+### Data Analytics | Business Intelligence | Cloud Analytics
 
-## 🔭 What I'm working on
-- 🏗️ **Walmart Retail Data Engineering Pipeline**: an end-to-end ELT pipeline from PostgreSQL to a Databricks lakehouse, with dbt and Airflow
-- 🦷 **Dental caries analytics**: extending my image-classification project with a predictive analysis phase on structured dental health data
-- 🎯 Prepping for placements: Python, SQL, and case-style analytics problems, daily
+Final-year MCA student at **USICT, GGSIPU, Delhi**, with a strong interest in transforming raw data into actionable business insights through SQL, Python, cloud technologies and interactive dashboards.
 
-## 🛠️ Skills
-**Languages:** Python, SQL
-**Analytics/BI:** Power BI, Excel (Pivot Tables, formulas)
-**Databases:** PostgreSQL, SQLite
-**Data Engineering:** ETL/ELT, dbt, Apache Airflow, Databricks, AWS S3, Docker
-**Libraries:** Pandas, NumPy
-**Other:** Git/GitHub, basic Streamlit deployment
+I enjoy working across the entire analytics lifecycle, from data extraction, cleaning and validation to exploratory analysis, predictive modelling and business reporting.
+
+🎯 Actively seeking opportunities as a **Data Analyst, Business Analyst or BI Analyst**.
+
+📍 Delhi NCR, India | Open to remote opportunities
+
+---
+
+## 🔭 What I'm Currently Working On
+
+- Building scalable data pipelines using Databricks, dbt and Apache Airflow.
+- Exploring advanced SQL, customer analytics and cloud-based data processing.
+- Strengthening my skills in business intelligence, statistical analysis and data storytelling.
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies & Skills |
+|----------|----------------------|
+| Programming | Python, SQL |
+| Business Intelligence | Power BI, DAX, Power Query, Excel |
+| Cloud Platforms | Google Cloud Platform, BigQuery, AWS S3 |
+| Databases | PostgreSQL, SQLite |
+| Data Analytics | EDA, Data Cleaning, Data Validation, RFM Analysis, Cohort Analysis, KPI Development |
+| Data Engineering | ETL/ELT, Apache Airflow, dbt, Databricks, Docker |
+| Machine Learning | Classification, Feature Selection, Model Evaluation, SHAP |
+| Python Libraries | Pandas, NumPy, Matplotlib, Scikit-learn |
+| Development Tools | Git, GitHub, Jupyter Notebook, Streamlit |
+
+---
 
 ## 📌 Featured Projects
 
-### [Walmart Retail Data Engineering Pipeline](https://github.com/kartiiksinghal/Walmart_Airflow_DBT_project)
-Building an end-to-end ELT pipeline over six relational retail tables (customers, stores, products, employees, orders, order items). Data moves from PostgreSQL through AWS S3 into a Databricks lakehouse, is transformed with dbt, and is orchestrated with Airflow on Docker.
-`Python` `PostgreSQL` `AWS S3` `Databricks` `dbt` `Airflow` `Docker`
+### 🛒 [E-Commerce Sales & Customer Analytics](https://github.com/kartiiksinghal/ecommerce-cloud-analytics)
 
-### [Dental Caries Detection using CNN & Transfer Learning](https://github.com/kartiiksinghal/dental-caries-detection-cnn)
-Academic project classifying dental X-rays as caries vs. normal, comparing a from-scratch CNN, MobileNetV2 transfer learning, classical ML (Logistic Regression, SVM, Random Forest, Ensemble) on extracted deep features, and an LSTM variant. Built on a small dataset (84 images), so the repo documents its limitations openly (small test set, no leakage check yet, no cross-validation) and lists the fixes in progress: leakage verification, k-fold CV, and Grad-CAM.
-`Python` `TensorFlow/Keras` `scikit-learn` `MobileNetV2`
+An end-to-end cloud analytics project using Google BigQuery and Power BI to evaluate sales performance, profitability, customer behaviour and operational efficiency.
 
-### [Expressify: Facial-Emotion-Detection](https://github.com/kartiiksinghal/Expressify-Facial-Emotion-Detection)
-CNN-based facial emotion classifier trained on the JAFFE dataset.
-`Python` `TensorFlow/Keras` `CNN`
+- Analyzed **182,102 order-item records** using 25 SQL scripts covering data exploration, validation, transformation and business analysis.
+- Evaluated **$2.70M in revenue**, **$1.41M in gross profit** and a **51.96% gross margin** using synthetic e-commerce data.
+- Segmented **27,556 customers** into seven RFM segments, identifying that 12.16% of buyers generated 22.51% of total revenue.
+- Developed a four-page interactive Power BI dashboard covering executive KPIs, product performance, geographic trends, customer retention and returns.
+- Performed cohort analysis and identified product categories with elevated return rates.
 
-## 📫 Connect with me
-- LinkedIn: https://www.linkedin.com/in/kartik-singhal-88915a256
-- Email: singhalkartik158@gmail.com
+`Google BigQuery` `SQL` `Power BI` `DAX` `RFM Analysis` `Cohort Analysis`
+
+[View Project](https://github.com/kartiiksinghal/ecommerce-cloud-analytics) | [Dashboard Preview](https://github.com/kartiiksinghal/ecommerce-cloud-analytics/blob/main/screenshots/01_executive_overview.png)
 
 ---
-*Open to Data Analyst / BA / BI roles in Delhi, Noida, Gurugram, also open to remote.*
+
+### 🦷 [Dental Caries Risk Prediction & Analytics](https://github.com/kartiiksinghal/dental-caries-predictive-analytics)
+
+A healthcare analytics project combining exploratory data analysis, predictive modelling and explainable machine learning to identify factors associated with dental caries risk among children and adolescents.
+
+- Integrated and analyzed **2,651 healthcare records** from multiple NHANES 2013–2014 datasets.
+- Performed data cleaning, exploratory analysis, class imbalance handling and predictive modelling.
+- Reduced feature dimensionality by **53.3%**, from 15 to 7 features, using permutation importance without compromising model performance.
+- Applied SHAP explainability to identify key predictive factors, with dental visit recency showing **2.25× greater model importance** than the next-ranked feature.
+- Evaluated machine learning models using cross-validation and hyperparameter tuning.
+
+`Python` `Pandas` `NumPy` `Scikit-learn` `SHAP` `Matplotlib`
+
+[View Project](https://github.com/kartiiksinghal/dental-caries-predictive-analytics)
+
+---
+
+### 🏗️ [Walmart Retail Data Engineering Pipeline](https://github.com/kartiiksinghal/Walmart_Airflow_DBT_project)
+
+**Status — In Progress**
+
+An end-to-end ELT pipeline designed to process retail transaction data and prepare analytics-ready datasets using cloud and data engineering technologies.
+
+- Working with six relational retail tables covering customers, stores, products, employees, orders and order items.
+- Building a data ingestion pipeline from PostgreSQL through AWS S3 into a Databricks lakehouse.
+- Developing data transformation workflows using dbt.
+- Implementing workflow orchestration using Apache Airflow and Docker.
+
+`Python` `PostgreSQL` `AWS S3` `Databricks` `dbt` `Apache Airflow` `Docker`
+
+[View Project](https://github.com/kartiiksinghal/Walmart_Airflow_DBT_project)
+
+---
+
+## 🎓 Education & Certifications
+
+- **Master of Computer Applications (MCA)** — Final Year  
+  University School of Information, Communication and Technology (USICT)  
+  Guru Gobind Singh Indraprastha University, Delhi
+
+- **NPTEL Certification** — Cloud Computing
+
+---
+
+## 📊 Areas of Interest
+
+- Business Intelligence & Dashboard Development
+- Customer Segmentation & Retention Analytics
+- Sales & Profitability Analysis
+- Predictive Analytics
+- Cloud Data Analytics
+- Data Engineering & Automation
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kartik-singhal-88915a256)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhalkartik158@gmail.com)
+
+📧 singhalkartik158@gmail.com
+
+---
+
+**Open to full-time opportunities and internships in Data Analytics, Business Analytics and Business Intelligence across Delhi, Noida, Gurugram and remote locations.**
