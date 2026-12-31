@@ -2,6 +2,8 @@
 
 ### Data Analytics | Business Intelligence | Cloud Analytics
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=githubpages&logoColor=white)](https://kartiiksinghal.github.io/)
+
 Final-year MCA student at **USICT, GGSIPU, Delhi**, with a strong interest in transforming raw data into actionable business insights through SQL, Python, cloud technologies and interactive dashboards.
 
 I enjoy working across the entire analytics lifecycle, from data extraction, cleaning and validation to exploratory analysis, predictive modelling and business reporting.
